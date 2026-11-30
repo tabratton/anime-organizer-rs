@@ -9,7 +9,7 @@ edition = "2024"
 anitomy = { git = "https://github.com/Rapptz/anitomy-rs.git", rev = "c5271be1d9fe71a49e93e98ac3f982b38e6e27b6" }
 anyhow = "1.0.102"
 lazy_static = "1.5.0"
-notify = "8.2.0"
+notify = "9.0.0"
 serde = { version = "1.0.228", features = ["derive"] }
 tokio = { version = "1.52.3", features = ["default", "fs", "rt-multi-thread", "rt", "macros", "sync", "time"] }
 toml = "1.1.2"
